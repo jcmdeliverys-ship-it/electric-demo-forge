@@ -141,6 +141,16 @@ html[data-embed] .wubble-banner,
 html[data-embed] [aria-label="Back to Wubble"] {
   display: none !important;
 }
+/* Framed previews can be throttled by the browser, so show everything at once */
+html[data-embed] .animate-fade-up,
+html[data-embed] main * {
+  animation: none !important;
+  transition: none !important;
+}
+html[data-embed] .reveal {
+  opacity: 1 !important;
+  transform: none !important;
+}
 
 @utility font-expanded {
   font-stretch: 125%;
