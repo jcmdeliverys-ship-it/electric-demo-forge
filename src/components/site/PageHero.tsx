@@ -18,7 +18,7 @@ export function PageHero({
   tall?: boolean;
 }) {
   return (
-    <section className="px-4 pt-[104px] sm:px-6 sm:pt-[120px]">
+    <section className="px-4 pt-[128px] sm:px-6 sm:pt-[144px]">
       <div className="mx-auto grid max-w-7xl items-end gap-10 border-b border-border pb-14 lg:grid-cols-[1.25fr_1fr] lg:gap-16">
         <div className="animate-fade-up">
           <p className="flex items-center gap-2 text-sm font-semibold text-copper">

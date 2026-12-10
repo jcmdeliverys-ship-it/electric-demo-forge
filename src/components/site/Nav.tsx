@@ -53,6 +53,14 @@ export function Nav() {
         scrolled || open ? "glass-panel border-border" : "border-transparent bg-background"
       }`}
     >
+      <div className={`overflow-hidden bg-ink text-[13px] text-white/75 transition-[max-height] duration-300 ${scrolled ? "max-h-0" : "max-h-10"}`}>
+        <div className="mx-auto flex h-9 max-w-7xl items-center justify-between gap-4 pl-20 pr-4 sm:pl-24 sm:pr-6">
+          <span className="truncate">NICEIC approved · Part P registered · Fully insured</span>
+          <span className="hidden shrink-0 sm:inline">
+            Mon to Fri 7.30 to 5.30 · <a href={tel} className="font-semibold text-white hover:text-copper-soft">Emergencies 24/7</a>
+          </span>
+        </div>
+      </div>
       <nav className="mx-auto flex h-[72px] max-w-7xl items-center justify-between gap-4 pl-20 pr-4 sm:pl-24 sm:pr-6">
         <Link to="/" aria-label="Elevate Electrical home">
           <Logo />
@@ -81,10 +89,11 @@ export function Nav() {
             {business.phone}
           </a>
           <Link
-            to="/booking"
-            className="hidden rounded-md bg-ink px-5 py-2.5 text-sm font-semibold text-white transition-colors hover:bg-copper sm:block"
+            to="/"
+            hash="quote"
+            className="hidden rounded-md copper-gradient px-5 py-2.5 text-sm font-semibold text-white transition hover:brightness-110 sm:block"
           >
-            Book a visit
+            Get a free quote
           </Link>
           <button
             type="button"

@@ -48,7 +48,7 @@
 :root {
   --radius: 6px;
 
-  --background: #eef0ef;
+  --background: #f7f5f1;
   --foreground: #17222d;
   --card: #ffffff;
   --card-foreground: #17222d;
@@ -56,28 +56,28 @@
   --popover-foreground: #17222d;
   --primary: #17222d;
   --primary-foreground: #ffffff;
-  --secondary: #e2e6e5;
+  --secondary: #ede8e0;
   --secondary-foreground: #17222d;
-  --muted: #e2e6e5;
+  --muted: #ede8e0;
   --muted-foreground: #4f5b66;
   --accent: #c1652a;
   --accent-foreground: #ffffff;
   --destructive: #b42318;
   --destructive-foreground: #ffffff;
-  --border: #d3d9d8;
-  --input: #c6cdcc;
+  --border: #e2dcd2;
+  --input: #d3ccc0;
   --ring: #c1652a;
 
   --copper: #c1652a;
   --copper-soft: #e9a272;
   --ink: #17222d;
   --ink-soft: #33414e;
-  --sand: #e2e6e5;
+  --sand: #ede8e0;
   --wire: #2c5c86;
 
   --gradient-copper: linear-gradient(180deg, #cc6f33, #b15a22);
-  --shadow-soft: 0 1px 0 #d3d9d8, 0 1px 2px rgb(23 34 45 / 0.06);
-  --shadow-lift: 0 1px 0 #c6cdcc, 0 14px 30px -18px rgb(23 34 45 / 0.35);
+  --shadow-soft: 0 1px 2px rgb(23 34 45 / 0.05), 0 4px 12px -6px rgb(23 34 45 / 0.08);
+  --shadow-lift: 0 2px 4px rgb(23 34 45 / 0.06), 0 18px 40px -20px rgb(23 34 45 / 0.35);
 
   /* Wubble brand: blue -> royal blue -> teal -> mint. Never restyled. */
   --wubble-gradient: linear-gradient(90deg, #1e7bfb 0%, #2b3fdc 32%, #12a5a5 68%, #57e3b0 100%);
@@ -130,12 +130,24 @@
   }
 }
 
+@utility font-script {
+  font-family: "Caveat", cursive;
+  font-weight: 600;
+  letter-spacing: 0;
+}
+
+/* Embedded on wubble.uk as a live preview: hide the demo chrome */
+html[data-embed] .wubble-banner,
+html[data-embed] [aria-label="Back to Wubble"] {
+  display: none !important;
+}
+
 @utility font-expanded {
   font-stretch: 125%;
 }
 
 @utility glass-panel {
-  background: rgb(238 240 239 / 0.92);
+  background: rgb(247 245 241 / 0.94);
   backdrop-filter: blur(10px);
   -webkit-backdrop-filter: blur(10px);
   border: 1px solid var(--border);
